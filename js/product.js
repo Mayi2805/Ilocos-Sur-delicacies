@@ -2,54 +2,43 @@
 // Sample product data
 // ============================
 const products = [
-    // CHICKEN
-    { id: 1, name: "Fried Chicken", price: 399, img: "img/fried.jpg", category: "chicken" },
-    { id: 2, name: "Chicken Nuggets", price: 149, img: "img/nuggets.jpg", category: "chicken" },
-    { id: 3, name: "Whole Fried Chicken", price: 299, img: "img/Wholechicken.jpg", category: "chicken" },
-    { id: 4, name: "Whole Roast Chicken", price: 299, img: "img/wholeroast.jpg", category: "chicken" },
-    { id: 13, name: "Chicken Wings", price: 199, img: "img/wings.jpg", category: "chicken" },
-    { id: 14, name: "Chicken Tenders", price: 159, img: "img/tenders.jpg", category: "chicken" },
-    { id: 15, name: "Spicy Fried Chicken", price: 429, img: "img/spicyfried.jpg", category: "chicken" },
-    { id: 16, name: "Garlic Chicken", price: 449, img: "img/garlicchicken.jpg", category: "chicken" },
-    { id: 30, name: "Spicy Chicken Wings", price: 199, img: "img/spicywings.jpg", category: "chicken" },
-    { id: 31, name: "Garlic Parmesan Chicken", price: 229, img: "img/garlicparmesan.jpg", category: "chicken" },
-    { id: 40, name: "Creamy Chicken Pasta", price: 189, img: "img/creamypasta.jpg", category: "chicken" },
-    { id: 41, name: "Chicken Sisig", price: 159, img: "img/sisig.jpg", category: "chicken" },
-    { id: 42, name: "Korean Fried Chicken", price: 229, img: "img/korean.jpg", category: "chicken" },
+    // ILOCOS DELICACIES
+    { id: 1, name: "Bagnet", price: 450, img: "img/bagnet.jpg", category: "delicacies" },
+    { id: 2, name: "Empanada (Vigan)", price: 60, img: "img/empanada.jpg", category: "delicacies" },
+    { id: 3, name: "Longganisa (Vigan)", price: 220, img: "img/longganisa.jpg", category: "delicacies" },
+    { id: 4, name: "Dinardaraan (Ilocano Dinuguan)", price: 120, img: "img/dinardaraan.jpg", category: "delicacies" },
+    { id: 13, name: "Okoy (Shrimp Fritters)", price: 50, img: "img/okoy.jpg", category: "delicacies" },
+    { id: 14, name: "Tinubong", price: 180, img: "img/tinubong.jpg", category: "delicacies" },
+    { id: 15, name: "Crispy Bagis (Crispy Pork Bits)", price: 120, img: "img/bagis.jpg", category: "delicacies" },
+    { id: 31, name: "Paksiw na Bangus (Ilocano Style)", price: 140, img: "img/paksiw.jpg", category: "delicacies" },
+    { id: 41, name: "Dinakdakan", price: 160, img: "img/dinakdakan.jpg", category: "delicacies" },
+    { id: 42, name: "Pinakbet Ilocano", price: 120, img: "img/pinakbet.jpg", category: "delicacies" },
 
-    // DRINKS 
-    { id: 5, name: "Cola", price: 25, img: "img/cola.jpg", category: "drinks" },
-    { id: 6, name: "Orange Juice", price: 35, img: "img/Orange juice.jpg", category: "drinks" },
-    { id: 7, name: "Mountain Dew", price: 25, img: "img/Dew.jpg", category: "drinks" },
-    { id: 8, name: "Iced Tea", price: 35, img: "img/Iced Tea.jpg", category: "drinks" },
-    { id: 17, name: "Lemonade", price: 30, img: "img/lemonade.jpg", category: "drinks" },
+    // ILOCOS DRINKS
+    { id: 5, name: "Fresh Sugarcane Juice", price: 40, img: "img/sugarcane.jpg", category: "drinks" },
+    { id: 6, name: "Calamansi Juice", price: 35, img: "img/calamansi.jpg", category: "drinks" },
+    { id: 8, name: "Iced Salabat", price: 30, img: "img/salabat.jpg", category: "drinks" },
+    { id: 17, name: "Sago’t Gulaman", price: 25, img: "img/sagotgulaman.jpg", category: "drinks" },
     { id: 18, name: "Mineral Water", price: 20, img: "img/water.jpg", category: "drinks" },
-    { id: 19, name: "Milk Tea", price: 79, img: "img/milktea.jpg", category: "drinks" },
-    { id: 20, name: "Grape Juice", price: 40, img: "img/grapejuice.jpg", category: "drinks" },
-    { id: 34, name: "Strawberry Shake", price: 59, img: "img/strawberryshake.jpg", category: "drinks" },
-    { id: 35, name: "Mango Smoothie", price: 69, img: "img/mangosmoothie.jpg", category: "drinks" },
+    { id: 19, name: "Buko Juice", price: 40, img: "img/buko.jpg", category: "drinks" },
+    { id: 20, name: "Fresh Melon Juice", price: 35, img: "img/melon.jpg", category: "drinks" },
+    { id: 34, name: "Mango Shake (Ilocos Carabao Mango)", price: 70, img: "img/mangoshake.jpg", category: "drinks" },
+    { id: 35, name: "Strawberry Milk (La Union)", price: 75, img: "img/strawberrymilk.jpg", category: "drinks" },
 
-    // MEALS
-    { id: 9, name: "Chicken Burger", price: 99, img: "img/burger.jpg", category: "meals" },
-    { id: 10, name: "Chicken Salad", price: 199, img: "img/salad.jpg", category: "meals" },
-    { id: 11, name: "Chicken Wrap", price: 149, img: "img/wrap.jpg", category: "meals" },
-    { id: 12, name: "Chicken Pizza", price: 499, img: "img/pizza.jpg", category: "meals" },
-    { id: 21, name: "Chicken Pasta", price: 179, img: "img/pasta.jpg", category: "meals" },
-    { id: 22, name: "Chicken Rice Bowl", price: 129, img: "img/ricebowl.jpg", category: "meals" },
-    { id: 23, name: "Chicken Tacos", price: 159, img: "img/tacos.jpg", category: "meals" },
-    { id: 24, name: "BBQ Chicken Meal", price: 249, img: "img/bbqmeal.jpg", category: "meals" },
-    { id: 32, name: "Chicken Fillet Meal", price: 169, img: "img/filletmeal.jpg", category: "meals" },
-    { id: 33, name: "Crispy Chicken Sandwich", price: 149, img: "img/crispychicken.jpg", category: "meals" },
-    { id: 36, name: "Budget Chicken Rice", price: 59, img: "img/budgetrice.jpg", category: "meals" },
-    { id: 37, name: "Chicken Lumpia Meal", price: 79, img: "img/lumpia.jpg", category: "meals" },
-    { id: 38, name: "Mini Chicken Burger", price: 69, img: "img/miniburger.jpg", category: "meals" },
-    { id: 39, name: "Egg & Chicken Combo", price: 89, img: "img/eggcombo.jpg", category: "meals" }
+    // ILOCOS MEALS
+    { id: 9, name: "Poqui-Poqui Meal", price: 120, img: "img/poquipoqui.jpg", category: "meals" },
+    { id: 10, name: "Bagnet Rice Meal", price: 180, img: "img/bagnet-meal.jpg", category: "meals" },
+    { id: 11, name: "Dinengdeng Meal", price: 140, img: "img/dinengdeng.jpg", category: "meals" },
+    { id: 12, name: "Vigan Longganisa Rice Meal", price: 150, img: "img/longganisa-meal.jpg", category: "meals" },
+    { id: 21, name: "Pinapaitan Meal", price: 140, img: "img/pinapaitan.jpg", category: "meals" },
+    { id: 22, name: "Lomi Ilocano", price: 90, img: "img/lomi.jpg", category: "meals" },
+    { id: 32, name: "Igado Meal", price: 150, img: "img/igado.jpg", category: "meals" },
 ];
 
 const categoryTitles = {
-    chicken: "Our Chicken Selection",
-    drinks: "Refreshing Drinks",
-    meals: "Delicious Chicken Meals"
+    delicacies: "Famous Ilocos Delicacies",
+    drinks: "Refreshing Ilocano Drinks",
+    meals: "Authentic Ilocano Meals"
 };
 
 // ============================

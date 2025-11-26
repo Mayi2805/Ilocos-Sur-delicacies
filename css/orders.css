@@ -1,6 +1,11 @@
-/* ============================
-   GLOBAL STYLES (MOBILE-FIRST)
-============================= */
+:root {
+    --accent: #ffb300;        /* main yellow */
+    --accent-dark: #e39d00;   /* darker yellow */
+    --accent-light: #fff3c4;  /* soft light yellow */
+    --text-dark: #333;
+    --card-bg: #fffef6;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -9,21 +14,23 @@
 }
 
 body {
-    background: #fafafa;
-    color: #333;
+    background: var(--accent-light);
+    color: var(--text-dark);
     line-height: 1.6;
 }
 
 .container {
     width: 95%;
-    max-width: 100%;
     margin: auto;
+    max-width: 100%;
 }
-
+/* ============================
+   HEADER
+============================= */
 .header {
-    background: #fff;
+    background: var(--card-bg);
     padding: 15px 20px;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
     position: sticky;
     top: 0;
     z-index: 1000;
@@ -38,9 +45,9 @@ body {
 .logo {
     display: flex;
     align-items: center;
-    font-size: 24px;
+    font-size: 18px;
     font-weight: bold;
-    color: #d63c0b;
+    color: var(--accent);
     gap: 10px;
 }
 
@@ -50,7 +57,7 @@ body {
     object-fit: cover;
 }
 
-/* Hamburger Icon for Mobile */
+/* Hamburger */
 .hamburger {
     display: flex;
     flex-direction: column;
@@ -65,11 +72,11 @@ body {
     display: block;
     height: 3px;
     width: 100%;
-    background-color: #d63c0b;
+    background-color: var(--accent);
     border-radius: 2px;
 }
 
-/* Navigation Menu */
+/* Navigation */
 #nav-menu {
     display: none;
     flex-direction: column;
@@ -79,9 +86,9 @@ body {
     top: 65px;
     left: 0;
     width: 100%;
-    background: #fff;
+    background: var(--card-bg);
     padding: 15px 0;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
 
 #nav-menu.active {
@@ -99,25 +106,33 @@ body {
 
 .nav-links a {
     text-decoration: none;
-    color: #333;
+    color: var(--text-dark);
     font-weight: 500;
     font-size: 1rem;
     transition: 0.3s;
 }
 
 .nav-links a:hover {
-    color: #d63c0b;
+    color: var(--accent-dark);
     font-weight: 600;
 }
 
-#cart-icon a {
+#cart-icon {
+    display: flex;           /* align icon and count horizontally */
+    align-items: center;     /* vertically center the count */
+    gap: 4px;                /* space between icon and count */
     font-size: 20px;
-    text-decoration: none;
-    color: #d63c0b;
     font-weight: bold;
+    margin-right: 15px; /* space from hamburger */
 }
 
-/* Show nav normally on tablets/desktops */
+#cart-icon a {
+    display: flex;           /* ensures icon and count stay in a row */
+    align-items: center;
+    text-decoration: none;
+    color: var(--accent);
+}
+
 @media (min-width: 769px) {
     .hamburger {
         display: none;
@@ -129,8 +144,8 @@ body {
         flex-direction: row;
         align-items: center;
         gap: 20px;
-        box-shadow: none;
         background: none;
+        box-shadow: none;
         width: auto;
         padding: 0;
     }
@@ -143,12 +158,12 @@ body {
     }
 }
 
-/* ============================
+/* =========================
    HERO SECTION
-============================= */
+========================= */
 .hero {
     background: url('hero.jpg') no-repeat center center/cover;
-    color: white;
+    color: var(--text-dark);
     text-align: center;
     padding: 100px 20px;
     position: relative;
@@ -159,7 +174,7 @@ body {
     position: absolute;
     top: 0; left: 0;
     width: 100%; height: 100%;
-    background-color: rgba(0, 0, 0, 0.4);
+    background-color: rgba(255, 179, 0, 0.3);
     z-index: 1;
 }
 
@@ -171,6 +186,7 @@ body {
 .hero-content h2 {
     font-size: 48px;
     margin-bottom: 10px;
+    color: var(--accent-dark);
 }
 
 .hero-content p {
@@ -188,15 +204,15 @@ body {
 
 #search-bar:focus {
     outline: none;
-    border-color: #DC143C;
-    box-shadow: 0 0 5px rgba(220, 19, 60, 0.5);
+    border-color: var(--accent-dark);
+    box-shadow: 0 0 5px rgba(227, 157, 0, 0.5);
 }
 
 /* Buttons */
 .btn {
-    background: #d63c0b;
+    background: var(--btn-bg);
     padding: 12px 25px;
-    color: white;
+    color: var(--text-dark);
     border: none;
     border-radius: 6px;
     text-decoration: none;
@@ -205,37 +221,31 @@ body {
 }
 
 .btn:hover {
-    background: #a52c07;
+    background: var(--btn-bg-hover);
     cursor: pointer;
 }
-/* ============================
+
+/* =========================
    ORDERS SECTION
-============================= */
+========================= */
 .orders-section {
     padding: 1.5rem 1rem;
     min-height: 80vh;
-    background-color: #f8f8f8;
+    background-color: var(--orders-bg);
     text-align: center;
 }
 
 .orders-section h2 {
     font-size: 1.7rem;
-    color: #DC143C;
+    color: var(--accent-dark);
     margin-bottom: 1.2rem;
-}
-
-#orders-list {
-    list-style: none;
-    padding: 0;
-    margin: 0 auto 1.5rem auto;
-    width: 100%;
 }
 
 #orders-list li {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    background: #fff;
+    background: var(--card-bg);
     padding: 12px 15px;
     margin-bottom: 10px;
     border-radius: 8px;
@@ -259,8 +269,8 @@ body {
 
 #orders-list li button,
 .btn-clear-orders {
-    background-color: #DC143C;
-    color: white;
+    background-color: rgb(255, 191, 0);
+    color: var(--text-dark);
     border: none;
     padding: 8px 12px;
     border-radius: 5px;
@@ -272,7 +282,7 @@ body {
 
 #orders-list li button:hover,
 .btn-clear-orders:hover {
-    background-color: #B22222;
+    background-color: var(--btn-bg-hover);
     transform: scale(1.05);
 }
 
@@ -287,21 +297,21 @@ body {
     font-size: 1rem;
 }
 
-/* ============================
+/* =========================
    FOOTER
-============================= */
+========================= */
 .footer {
-    background: #d63c0b;
+    background: var(--footer-bg);
     text-align: center;
     padding: 15px 10px;
-    color: #fff;
+    color: var(--text-dark);
     margin-top: 30px;
     font-size: 0.9rem;
 }
 
-/* ============================
-   TABLET / DESKTOP STYLES
-============================= */
+/* =========================
+   MEDIA QUERIES
+========================= */
 @media (min-width: 769px) {
     .container {
         width: 90%;
@@ -318,11 +328,16 @@ body {
         display: none;
     }
 
-    .nav {
+    #nav-menu {
         display: flex !important;
+        position: static;
         flex-direction: row;
         align-items: center;
         gap: 20px;
+        background: none;
+        box-shadow: none;
+        width: auto;
+        padding: 0;
     }
 
     .nav-links {

@@ -1,25 +1,20 @@
-// Sample product data (same as before)
 const products = [
-     { id: 13, name: "Spicy Chicken Wings", price: 199, img: "img/spicywings.jpg", category: "featured" },
-    { id: 14, name: "Garlic Parmesan Chicken", price: 229, img: "img/garlicparmesan.jpg", category: "featured" },
-    { id: 15, name: "Chicken Fillet Meal", price: 169, img: "img/filletmeal.jpg", category: "featured" },
-    { id: 16, name: "Crispy Chicken Sandwich", price: 149, img: "img/crispychicken.jpg", category: "featured" },
-     { id: 17, name: "Strawberry Shake", price: 59, img: "img/strawberryshake.jpg", category: "new" },
-    { id: 18, name: "Mango Smoothie", price: 69, img: "img/mangosmoothie.jpg", category: "new" },
-    { id: 17, name: "Honey Glazed Chicken", price: 249, img: "img/honeyglazed.jpg", category: "new" },
-    { id: 18, name: "Creamy Chicken Pasta", price: 189, img: "img/creamypasta.jpg", category: "new" },
-    { id: 19, name: "Chicken Sisig", price: 159, img: "img/sisig.jpg", category: "new" },
-    { id: 20, name: "Korean Fried Chicken", price: 229, img: "img/korean.jpg", category: "new" },
-    { id: 21, name: "Budget Chicken Rice", price: 59, img: "img/budgetrice.jpg", category: "tipid" },
-    { id: 22, name: "Chicken Lumpia Meal", price: 79, img: "img/lumpia.jpg", category: "tipid" },
-    { id: 23, name: "Mini Chicken Burger", price: 69, img: "img/miniburger.jpg", category: "tipid" },
-    { id: 24, name: "Egg & Chicken Combo", price: 89, img: "img/eggcombo.jpg", category: "tipid" }
-]
+  { id: 1, name: 'Vigan Bagnet', price: 350, category: 'original', img: 'img/bagnet.jpg', category: 'featured'},
+  { id: 2, name: 'Bagnet Meal', price: 150, category: 'meal', img: 'img/bagnet-meal.jpg',category: 'tipid' },
+  { id: 3, name: 'Vigan Longganisa', price: 180, category: 'original', img: 'img/longganisa.jpg', category: 'featured'},
+  { id: 4, name: 'Longganisa Meal', price: 120, category: 'meal', img: 'img/longganisa-meal.jpg',category: 'tipid' },
+  { id: 5, name: 'Smoked Fish', price: 150, category: 'original', img: 'img/smokedfish.jpg', category: 'featured' },
+  { id: 6, name: 'Smoked Fish Meal', price: 110, category: 'meal', img: 'img/smoked-meal.jpg',category: 'tipid' },
+  { id: 7, name: 'Ilocos Empanada', price: 60, category: 'snack', img: 'img/empanada.jpg', category: 'featured' },
+  { id: 8, name: 'Special Empanada', price: 100, category: 'meal', img: 'img/empanada-meal.jpg',category: 'tipid' },
+  { id: 9, name: 'Pinakbet Ilocano', price: 120, category: 'original', img: 'img/pinakbet.jpg', category: 'featured' },
+  { id: 10, name: 'Pinakbet Meal', price: 140, category: 'meal', img: 'img/pinakbet-meal.jpg',category: 'tipid' }
+];
 
 const categoryTitles = {
     featured: "Featured Products",
     new: "New Products",
-    tipid: "Tipid Meals"
+    tipid: "Meals"
 };
 
 // Load cart from localStorage
@@ -158,3 +153,5 @@ if (searchBar) {
         });
     });
 }
+
+

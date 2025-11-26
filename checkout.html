@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Checkout — Ilocos Sur Foods</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header-small">
+<a href="cart.html" class="back">⬅</a>
+<h1>Checkout</h1>
+</header>
+
+
+<main class="checkout-main">
+<section class="order-preview">
+<h2>Your Order</h2>
+<div id="order-list">
+<!-- JS will render order summary -->
+</div>
+<div class="order-total">Total: ₱<span id="order-total">0</span></div>
+</section>
+
+
+<section class="form-section">
+<h2>Delivery Details</h2>
+<label>Full Name</label>
+<input id="customer-name" type="text" placeholder="Juan Dela Cruz">
+
+
+<label>Address</label>
+<input id="customer-address" type="text" placeholder="Vigan City, Ilocos Sur">
+
+
+<label>Contact Number</label>
+<input id="customer-phone" type="text" placeholder="09xxxxxxxxx">
+
+
+<label>Payment Method</label>
+<select id="payment-method">
+<option>Cash on Delivery</option>
+<option>GCash</option>
+</select>
+
+
+<button id="place-order" class="place-order">Place Order</button>
+
+
+<p id="order-msg" class="order-msg"></p>
+</section>
+</main>
+
+
+<script src="home.js"></script>
+</body>
+</html>

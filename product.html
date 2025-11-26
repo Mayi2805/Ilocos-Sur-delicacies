@@ -3,45 +3,44 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Drunken Chicken</title>
+  <title>Flavors of Ilocos Sur</title>
   <link rel="stylesheet" href="css/product.css">
 </head>
 <body>
 
-  <!-- HEADER -->
-  <header class="header">
-    <div class="container header-content">
-      <h1 class="logo">
-        <img src="img/logo.jpg" alt="Drunken Chicken Logo" class="logo-img">
-        Drunken Chicken
-      </h1>
+<header class="header">
+  <div class="container header-content">
+    <h1 class="logo">
+      <img src="img/logo.jpg" alt="Drunken Chicken Logo" class="logo-img">
+      Flavors of Ilocos Sur
+    </h1>
 
-      <div class="hamburger" id="hamburger">
-      <span></span>
+    <!-- Cart icon outside hamburger -->
+    <div id="cart-icon" class="cart-icon">
+      <a href="cart.html" title="View Cart">🛒 <span id="cart-count">0</span></a>
+    </div>
+
+    <!-- Hamburger button -->
+    <div class="hamburger" id="hamburger">
+      <span></span> 
       <span></span>
       <span></span>
     </div>
 
+    <!-- Navigation menu -->
+    <nav id="nav-menu" class="nav">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="product.html">Products</a></li>
+        <li><a href="orders.html">Orders</a></li>
+      </ul>
 
-      <nav id="nav-menu" class="nav">
-        <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="product.html">Products</a></li>
-            <li><a href="orders.html">Orders</a></li>
-        </ul>
+      <!-- Search bar -->
+      <input type="text" id="search-bar" placeholder="Search products..." />
+    </nav>
+  </div>
+</header>
 
-
-        <!-- Search bar -->
-        <input type="text" id="search-bar" placeholder="Search products..." />
-
-        <!-- LINK TO CART PAGE -->
-        <div id="cart-icon" class="cart-icon">
-            <a href="cart.html" title="View Cart">🛒 <span id="cart-count">0</span></a>
-        </div>
-        </nav>
-
-    </div>
-  </header>
 
   <!-- PRODUCTS SECTION -->
   <section id="products" class="products-section">
@@ -53,7 +52,7 @@
   <!-- FOOTER -->
   <footer class="footer">
     <div class="container">
-      <p>&copy; 2025 Drunken Chicken. All rights reserved.</p>
+      <p>&copy; Flavors of Ilocos Sur. All rights reserved.</p>
     </div>
   </footer>
 
